@@ -1,0 +1,9 @@
+check,value
+rows,136864
+unique_sku,1910
+categories,121
+brands,73
+date_min,2025-09-12 00:00:00
+date_max,2026-03-07 00:00:00
+missing_values,0
+duplicates_sku_date,0
